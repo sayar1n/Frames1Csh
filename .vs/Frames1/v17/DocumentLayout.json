@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\services\\inmemoryitemstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\services\\inmemoryitemstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\services\\itemstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\services\\itemstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\models\\createitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\models\\createitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\middleware\\requesttimingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\middleware\\requesttimingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\middleware\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\middleware\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\exceptions\\itemnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\exceptions\\itemnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\controllers\\itemcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\controllers\\itemcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\frames1.postman_collection.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\frames1.postman_collection.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|c:\\users\\future\\documents\\\u0443\u0447\u0435\u0431\u0430\\\u0444\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\frames1\\frames1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BE34977-C7D7-4E81-BF2D-1C5FAAC20CD6}|Frames1\\Frames1.csproj|solutionrelative:frames1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Models\\CreateItemDto.cs",
+              "RelativeDocumentMoniker": "Frames1\\Models\\CreateItemDto.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Models\\CreateItemDto.cs",
+              "RelativeToolTip": "Frames1\\Models\\CreateItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:44:12.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItemStore.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Services\\ItemStore.cs",
+              "RelativeDocumentMoniker": "Frames1\\Services\\ItemStore.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Services\\ItemStore.cs",
+              "RelativeToolTip": "Frames1\\Services\\ItemStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T12:03:32.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InMemoryItemStore.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Services\\InMemoryItemStore.cs",
+              "RelativeDocumentMoniker": "Frames1\\Services\\InMemoryItemStore.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Services\\InMemoryItemStore.cs",
+              "RelativeToolTip": "Frames1\\Services\\InMemoryItemStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T12:06:28.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Program.cs",
+              "RelativeDocumentMoniker": "Frames1\\Program.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Program.cs",
+              "RelativeToolTip": "Frames1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T12:18:09.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "Frames1\\Models\\Item.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Models\\Item.cs",
+              "RelativeToolTip": "Frames1\\Models\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:56:13.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RequestTimingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Middleware\\RequestTimingMiddleware.cs",
+              "RelativeDocumentMoniker": "Frames1\\Middleware\\RequestTimingMiddleware.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Middleware\\RequestTimingMiddleware.cs",
+              "RelativeToolTip": "Frames1\\Middleware\\RequestTimingMiddleware.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:29:22.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RequestLoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "Frames1\\Middleware\\RequestLoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeToolTip": "Frames1\\Middleware\\RequestLoggingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T12:17:16.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Middleware\\ErrorHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "Frames1\\Middleware\\ErrorHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Middleware\\ErrorHandlingMiddleware.cs",
+              "RelativeToolTip": "Frames1\\Middleware\\ErrorHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T12:09:11.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "Frames1\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "Frames1\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:54:39.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ItemNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Exceptions\\ItemNotFoundException.cs",
+              "RelativeDocumentMoniker": "Frames1\\Exceptions\\ItemNotFoundException.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Exceptions\\ItemNotFoundException.cs",
+              "RelativeToolTip": "Frames1\\Exceptions\\ItemNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:53:01.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ItemContoller.cs",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Controllers\\ItemContoller.cs",
+              "RelativeDocumentMoniker": "Frames1\\Controllers\\ItemContoller.cs",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Controllers\\ItemContoller.cs",
+              "RelativeToolTip": "Frames1\\Controllers\\ItemContoller.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T12:15:34.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\README.md",
+              "RelativeDocumentMoniker": "Frames1\\README.md",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\README.md",
+              "RelativeToolTip": "Frames1\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-03-06T13:29:20.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Frames1.postman_collection.json",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Frames1.postman_collection.json",
+              "RelativeDocumentMoniker": "Frames1\\Frames1.postman_collection.json",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\Frames1.postman_collection.json",
+              "RelativeToolTip": "Frames1\\Frames1.postman_collection.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-06T13:18:14.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\appsettings.json",
+              "RelativeDocumentMoniker": "Frames1\\appsettings.json",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\appsettings.json",
+              "RelativeToolTip": "Frames1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-06T12:07:35.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Frames1\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\future\\Documents\\\u0423\u0447\u0435\u0431\u0430\\\u0424\u0440\u0435\u0439\u043C\u044B \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435\\Frames1\\Frames1\\appsettings.Development.json",
+              "RelativeToolTip": "Frames1\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-06T11:21:43.179Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
